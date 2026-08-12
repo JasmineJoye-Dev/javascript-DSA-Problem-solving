@@ -32,3 +32,12 @@ function appendingObjectItem() {
 
 }
 appendingObjectItem();
+
+
+//just removing whitespaces in strings
+function removeWhitespaces(Sring) {
+    let removeSpaces = Sring.split(' ').join('');
+    console.log(removeSpaces)
+}
+let userString = prompt("enter your selected string here ")
+removeWhitespaces(userString);
