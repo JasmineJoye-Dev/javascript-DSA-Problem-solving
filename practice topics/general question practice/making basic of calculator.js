@@ -1,16 +1,16 @@
 function btnValue(value) {
-    let InputBox = document.getElementById("inputBox").value += value;
+    let InputBox = document.getElementById("InputBox").value += value;
 }
 function ClearInput() {
-    document.getElementById("inputBox").value = "";
+    document.getElementById("InputBox").value = "";
 }
 function calculate() {
     try {
-        const result = eval(document.getElementById("inputBox").value);
-        document.getElementById("inputBox").value = result;
+        const result = eval(document.getElementById("InputBox").value);
+        document.getElementById("InputBox").value = result;
 
     }
     catch {
-        document.getElementById("inputBox").value = "Error"
+        document.getElementById("InputBox").value = "Error"
     }
 }
