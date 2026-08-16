@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<link rel="stylesheet" href="style.css">
 
 <body>
     <!-- <label for="
@@ -14,7 +15,7 @@
     <span id="eye-icon" onclick="VisibleOfText()">👁️</span> -->
     <div class="container">
         <input type="text" id="InputBox">
-        <div>
+        <div class="buttons">
             <button onclick="btnValue('7')">7</button>
             <button onclick="btnValue('8')">8</button>
             <button onclick="btnValue('9')">9</button>
@@ -31,7 +32,7 @@
             <button onclick="btnValue('.')">.</button>
             <button onclick=" ClearInput()">C</button>
             <button onclick="btnValue('+')">+</button>
-            <button onclick="ClearInput()">=</button>
+            <button onclick="calculate()">=</button>
         </div>
 
     </div>

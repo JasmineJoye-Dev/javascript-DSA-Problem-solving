@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(187, 171, 151);
+
+}
+
+.container {
+    height: 40vmin;
+    width: 32vmin;
+    display: flex;
+
+    justify-content: center;
+    flex-direction: column;
+    flex-direction: no-wrap;
+    background-color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+
+}
