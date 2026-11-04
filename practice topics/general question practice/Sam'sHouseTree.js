@@ -7,15 +7,15 @@ function countApplesAndOranges(s, t, a, b, apples, oranges) {
         if (applePosition >= s && applePosition <= t) {
             apCount++;
         }
-        console.log(apCount)
     }
     for (let i = 0; i < oranges.length; i++) {
         let orangePosition = b + oranges[i];
         if (orangePosition >= s && orangePosition <= t) {
             orCount++;
         }
-        console.log(orCount)
-    }
 
+    }
+    console.log(apCount)
+    console.log(orCount)
 }
-countApplesAndOranges(7, 11, 5, 15, [-2, 2, 1], [5, -2])
+countApplesAndOranges(7, 11, 5, 15, [-2, 2, 1], [5, -6])
