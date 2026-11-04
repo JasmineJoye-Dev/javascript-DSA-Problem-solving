@@ -1,4 +1,5 @@
-let string ="jasmine";
+let n;
+let string = prompt(n);
 let stack=[];
 let reverse="";
 for(let i=0; i<string.length; i++){
