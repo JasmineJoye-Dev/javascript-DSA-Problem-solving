@@ -1,8 +1,8 @@
 function fib(n){
-let arr=[0,1];
-for(let i=2; i<=n; i++){
-    arr.push(arr[i-1]+arr[i-2]);
+if(n<=1){
+    return n;
 }
-console.log(arr[n])
+return fib(n-1)+fib(n-2)
+
 }
-fib(4)
+console.log(fib(3))
